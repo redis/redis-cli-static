@@ -35,8 +35,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # The default build version's tarball is verified against this before building.
 # Bump both together when bumping .redis_version. Other versions can be checked
 # by passing --sha256 (see below).
-PINNED_REF="8.12.1"
-PINNED_SHA256="dd744f4526db575422fe2c36f8444c4c23c5d20ed7ba472be08f2d66d98ada42"
+PINNED_REF="8.12.2"
+PINNED_SHA256="b38d5d37bd6de9310070efa6575af9198b3cbbe89c1f4ebd38661767f0654d55"
 
 host_os()   { case "$(uname -s)" in Linux) echo linux;; Darwin) echo darwin;; *) echo "unsupported OS: $(uname -s)" >&2; exit 1;; esac; }
 host_arch() { case "$(uname -m)" in x86_64|amd64) echo amd64;; aarch64|arm64) echo arm64;; *) echo "unsupported arch: $(uname -m)" >&2; exit 1;; esac; }
